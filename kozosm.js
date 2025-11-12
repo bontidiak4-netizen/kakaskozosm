@@ -12,13 +12,13 @@ function tablaLetrehoz() {
     jatekosTabla.innerHTML = '';
     gepTabla.innerHTML = '';
     for (let i = 0; i < tablaMeret * tablaMeret; i++) {
-        // Játékos tábla
+        
         const jCell = document.createElement('div');
         jCell.className = 'cell';
         jCell.dataset.index = i;
         jCell.addEventListener('click', jatekosHajoKatt);
         jatekosTabla.appendChild(jCell);
-        // Számítógép tábla
+        
         const gCell = document.createElement('div');
         gCell.className = 'cell';
         gCell.dataset.index = i;
